@@ -715,6 +715,27 @@ padding-bottom: 50px;
         flex: 0 0 100%;
         max-width: 100%;
     }
+
+    .aside{ left: -220px; transition: left 0.3s; }
+.aside.open{ left: 0; }
+.nav-toggler{
+    display: block;
+    position: absolute;
+    top: 15px;
+    left: calc(100% + 15px);
+    width: 40px;
+    height: 40px;
+    background: var(--bg-black-100);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.nav-toggler::after{
+    content: "☰";
+    display: block;
+    text-align: center;
+    line-height: 40px;
+    color: var(--text-black-900);
+}
 }
 
 
